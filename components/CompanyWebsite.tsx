@@ -10,6 +10,7 @@ import SocialSection from './sections/SocialSection';
 import ContactSection from './sections/ContactSection';
 import Footer from './sections/Footer';
 import ShowcaseVideoSection from './sections/ShowcaseVideoSection';
+import StudioAppreciation from './sections/StudioAppreciation';
 
 export default function CompanyWebsite() {
   return (
@@ -23,6 +24,7 @@ export default function CompanyWebsite() {
       <VideosSection />
       <SocialSection />
       <ContactSection />
+      <StudioAppreciation />
       <Footer />
     </div>
   );
